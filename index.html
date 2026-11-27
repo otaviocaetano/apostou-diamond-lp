@@ -1,0 +1,1594 @@
+<!DOCTYPE html>
+<!--
+  LP Apostou Diamond — versão standalone (campanha Meta)
+  Origem: página /diamond do index.html (renderDiamondPage), extraída para arquivo único.
+  Ajustes: FOTO_PRINCIPAL_DIAMOND no hero, FOTO_BAR no card Bar, rodapé sem as rotas da SPA (mantidos marca, redes, contato, links legais e selos).
+           Sem links para o site de apostas online.
+  Doc "Atualizações LP Salas e Diamond" (Laura, slides 6-9): textos do topo, manifesto, cards e entrada;
+           Uber, aviso +18 do "Venha conhecer" e selos ISO removidos; linha da BETPR movida para o rodapé; e-mail suporte@apostouloterias.com.br.
+  Logos Diamond Apostou Loterias (SVG do Drive) no topo e no "Venha conhecer".
+  Logo Apostou Loterias (SVG de apostouloterias-site/imagens/design_assets) no rodapé.
+  Domínio: https://apostoudiamond.com.br/ (og:image, og:url e canonical já apontam para ele).
+-->
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>Apostou Diamond | A nova era das loterias tem endereço no Batel</title>
+  <meta name="description"
+    content="Descubra o Diamond Apostou, onde sofisticação, exclusividade e prestígio convergem numa experiência única no Paraná.">
+  <meta property="og:title" content="Apostou Diamond | A nova era das loterias tem endereço no Batel">
+  <meta property="og:description"
+    content="Descubra o Diamond Apostou, onde sofisticação, exclusividade e prestígio convergem numa experiência única no Paraná.">
+  <meta property="og:image" content="https://apostoudiamond.com.br/assets/img/foto-principal.webp">
+  <meta property="og:url" content="https://apostoudiamond.com.br/">
+  <link rel="canonical" href="https://apostoudiamond.com.br/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/logos/favicon.png">
+  <link rel="preload" as="image" href="assets/img/foto-principal-mobile.webp" fetchpriority="high"
+    media="(max-width: 1023px)">
+  <link rel="preload" as="image" href="assets/img/foto-principal-desktop.webp" fetchpriority="high"
+    media="(min-width: 1024px)">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/TuskerGrotesk-5600Semibold.woff2" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'pixel_view_content', content_name: 'Diamond', content_category: 'Diamond' });
+  </script>
+  <!-- Google Tag Manager -->
+  <script>window.dataLayer = window.dataLayer || []; (function (w, d, s, l, i) { w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' }); var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f); })(window, document, 'script', 'dataLayer', 'GTM-54RJHTR6');</script>
+  <!-- End Google Tag Manager -->
+
+  <style>
+    /* ---------- Base do Tailwind (preflight), copiada de components/css/tailwind.min.css ---------- */
+    *,
+    :after,
+    :before {
+      --tw-border-spacing-x: 0;
+      --tw-border-spacing-y: 0;
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-rotate: 0;
+      --tw-skew-x: 0;
+      --tw-skew-y: 0;
+      --tw-scale-x: 1;
+      --tw-scale-y: 1;
+      --tw-pan-x: ;
+      --tw-pan-y: ;
+      --tw-pinch-zoom: ;
+      --tw-scroll-snap-strictness: proximity;
+      --tw-gradient-from-position: ;
+      --tw-gradient-via-position: ;
+      --tw-gradient-to-position: ;
+      --tw-ordinal: ;
+      --tw-slashed-zero: ;
+      --tw-numeric-figure: ;
+      --tw-numeric-spacing: ;
+      --tw-numeric-fraction: ;
+      --tw-ring-inset: ;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-color: rgba(59, 130, 246, .5);
+      --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-ring-shadow: 0 0 #0000;
+      --tw-shadow: 0 0 #0000;
+      --tw-shadow-colored: 0 0 #0000;
+      --tw-blur: ;
+      --tw-brightness: ;
+      --tw-contrast: ;
+      --tw-grayscale: ;
+      --tw-hue-rotate: ;
+      --tw-invert: ;
+      --tw-saturate: ;
+      --tw-sepia: ;
+      --tw-drop-shadow: ;
+      --tw-backdrop-blur: ;
+      --tw-backdrop-brightness: ;
+      --tw-backdrop-contrast: ;
+      --tw-backdrop-grayscale: ;
+      --tw-backdrop-hue-rotate: ;
+      --tw-backdrop-invert: ;
+      --tw-backdrop-opacity: ;
+      --tw-backdrop-saturate: ;
+      --tw-backdrop-sepia: ;
+      --tw-contain-size: ;
+      --tw-contain-layout: ;
+      --tw-contain-paint: ;
+      --tw-contain-style:
+    }
+
+    ::backdrop {
+      --tw-border-spacing-x: 0;
+      --tw-border-spacing-y: 0;
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-rotate: 0;
+      --tw-skew-x: 0;
+      --tw-skew-y: 0;
+      --tw-scale-x: 1;
+      --tw-scale-y: 1;
+      --tw-pan-x: ;
+      --tw-pan-y: ;
+      --tw-pinch-zoom: ;
+      --tw-scroll-snap-strictness: proximity;
+      --tw-gradient-from-position: ;
+      --tw-gradient-via-position: ;
+      --tw-gradient-to-position: ;
+      --tw-ordinal: ;
+      --tw-slashed-zero: ;
+      --tw-numeric-figure: ;
+      --tw-numeric-spacing: ;
+      --tw-numeric-fraction: ;
+      --tw-ring-inset: ;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-color: rgba(59, 130, 246, .5);
+      --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-ring-shadow: 0 0 #0000;
+      --tw-shadow: 0 0 #0000;
+      --tw-shadow-colored: 0 0 #0000;
+      --tw-blur: ;
+      --tw-brightness: ;
+      --tw-contrast: ;
+      --tw-grayscale: ;
+      --tw-hue-rotate: ;
+      --tw-invert: ;
+      --tw-saturate: ;
+      --tw-sepia: ;
+      --tw-drop-shadow: ;
+      --tw-backdrop-blur: ;
+      --tw-backdrop-brightness: ;
+      --tw-backdrop-contrast: ;
+      --tw-backdrop-grayscale: ;
+      --tw-backdrop-hue-rotate: ;
+      --tw-backdrop-invert: ;
+      --tw-backdrop-opacity: ;
+      --tw-backdrop-saturate: ;
+      --tw-backdrop-sepia: ;
+      --tw-contain-size: ;
+      --tw-contain-layout: ;
+      --tw-contain-paint: ;
+      --tw-contain-style:
+    }
+
+    /*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/
+    *,
+    :after,
+    :before {
+      box-sizing: border-box;
+      border: 0 solid #e5e7eb
+    }
+
+    :after,
+    :before {
+      --tw-content: ""
+    }
+
+    :host,
+    html {
+      line-height: 1.5;
+      -webkit-text-size-adjust: 100%;
+      -moz-tab-size: 4;
+      -o-tab-size: 4;
+      tab-size: 4;
+      font-family: Montserrat, sans-serif;
+      font-feature-settings: normal;
+      font-variation-settings: normal;
+      -webkit-tap-highlight-color: transparent
+    }
+
+    body {
+      margin: 0;
+      line-height: inherit
+    }
+
+    hr {
+      height: 0;
+      color: inherit;
+      border-top-width: 1px
+    }
+
+    abbr:where([title]) {
+      -webkit-text-decoration: underline dotted;
+      text-decoration: underline dotted
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-size: inherit;
+      font-weight: inherit
+    }
+
+    a {
+      color: inherit;
+      text-decoration: inherit
+    }
+
+    b,
+    strong {
+      font-weight: bolder
+    }
+
+    code,
+    kbd,
+    pre,
+    samp {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace;
+      font-feature-settings: normal;
+      font-variation-settings: normal;
+      font-size: 1em
+    }
+
+    small {
+      font-size: 80%
+    }
+
+    sub,
+    sup {
+      font-size: 75%;
+      line-height: 0;
+      position: relative;
+      vertical-align: baseline
+    }
+
+    sub {
+      bottom: -.25em
+    }
+
+    sup {
+      top: -.5em
+    }
+
+    table {
+      text-indent: 0;
+      border-color: inherit;
+      border-collapse: collapse
+    }
+
+    button,
+    input,
+    optgroup,
+    select,
+    textarea {
+      font-family: inherit;
+      font-feature-settings: inherit;
+      font-variation-settings: inherit;
+      font-size: 100%;
+      font-weight: inherit;
+      line-height: inherit;
+      letter-spacing: inherit;
+      color: inherit;
+      margin: 0;
+      padding: 0
+    }
+
+    button,
+    select {
+      text-transform: none
+    }
+
+    button,
+    input:where([type=button]),
+    input:where([type=reset]),
+    input:where([type=submit]) {
+      -webkit-appearance: button;
+      background-color: transparent;
+      background-image: none
+    }
+
+    :-moz-focusring {
+      outline: auto
+    }
+
+    :-moz-ui-invalid {
+      box-shadow: none
+    }
+
+    progress {
+      vertical-align: baseline
+    }
+
+    ::-webkit-inner-spin-button,
+    ::-webkit-outer-spin-button {
+      height: auto
+    }
+
+    [type=search] {
+      -webkit-appearance: textfield;
+      outline-offset: -2px
+    }
+
+    ::-webkit-search-decoration {
+      -webkit-appearance: none
+    }
+
+    ::-webkit-file-upload-button {
+      -webkit-appearance: button;
+      font: inherit
+    }
+
+    summary {
+      display: list-item
+    }
+
+    blockquote,
+    dd,
+    dl,
+    figure,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    hr,
+    p,
+    pre {
+      margin: 0
+    }
+
+    fieldset {
+      margin: 0
+    }
+
+    fieldset,
+    legend {
+      padding: 0
+    }
+
+    menu,
+    ol,
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0
+    }
+
+    dialog {
+      padding: 0
+    }
+
+    textarea {
+      resize: vertical
+    }
+
+    input::-moz-placeholder,
+    textarea::-moz-placeholder {
+      opacity: 1;
+      color: #9ca3af
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+      opacity: 1;
+      color: #9ca3af
+    }
+
+    [role=button],
+    button {
+      cursor: pointer
+    }
+
+    :disabled {
+      cursor: default
+    }
+
+    audio,
+    canvas,
+    embed,
+    iframe,
+    img,
+    object,
+    svg,
+    video {
+      display: block;
+      vertical-align: middle
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto
+    }
+
+    [hidden]:where(:not([hidden=until-found])) {
+      display: none
+    }
+
+    .\!container {
+      width: 100% !important
+    }
+
+    /* ---------- Fontes ---------- */
+    @font-face {
+      font-family: 'Tusker Grotesk 5600 Semibold';
+      src: url('assets/fonts/TuskerGrotesk-5600Semibold.woff2') format('woff2');
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'PP Watch';
+      src: url('assets/fonts/PPWatch-Bold.otf') format('opentype');
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    /* ---------- Base herdada do site (style.css) ---------- */
+    :root {
+      color-scheme: dark;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background-color: #050B20;
+      color: #FAFAFA;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1,
+    h2 {
+      font-family: 'Tusker Grotesk 5600 Semibold', sans-serif !important;
+      line-height: calc(1em + 10pt) !important;
+    }
+
+    h3,
+    h4 {
+      font-family: 'Tusker Grotesk 5600 Semibold', sans-serif !important;
+      line-height: calc(1em + 8pt) !important;
+    }
+
+    p,
+    span,
+    div,
+    a,
+    li,
+    button,
+    label {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    button {
+      font-family: 'Montserrat', sans-serif !important;
+    }
+
+    h1 span,
+    h2 span,
+    h3 span,
+    h4 span {
+      font-family: inherit !important;
+    }
+
+    @keyframes status-pulse {
+
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0.4;
+      }
+    }
+
+    /* ---------- Página Diamond ---------- */
+
+    .da-page {
+      background: #050B20;
+      color: #FAFAFA;
+      overflow-x: hidden;
+    }
+
+    .da-page *,
+    .da-page *::before,
+    .da-page *::after {
+      box-sizing: border-box;
+    }
+
+    .da-overline {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: 0.7rem;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      color: rgba(133, 111, 67, 0.75);
+    }
+
+    .da-display {
+      font-family: 'PP Watch', 'Poppins', 'Montserrat', sans-serif !important;
+      font-weight: 700;
+      line-height: 1.0 !important;
+      letter-spacing: 0.02em;
+      color: #FAFAFA;
+    }
+
+    .da-gold {
+      color: #856F43;
+    }
+
+    .da-border-gold {
+      border-color: rgba(133, 111, 67, 0.3);
+    }
+
+    .da-bg-surface {
+      background: #0F1630;
+    }
+
+    .da-hero-section {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      padding: 0 1.5rem 3.5rem;
+      overflow: hidden;
+    }
+
+    .da-hero-bg {
+      position: absolute;
+      inset: 0;
+      background: #050B20;
+      overflow: hidden;
+    }
+
+    .da-hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center top;
+      display: block;
+      transition: transform 8s ease;
+    }
+
+    .da-hero-section:hover .da-hero-bg img {
+      transform: scale(1.02);
+    }
+
+    .da-hero-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, #050B20 0%, #050B20 35%, rgba(5, 11, 32, 0.92) 55%, rgba(5, 11, 32, 0.5) 75%, rgba(5, 11, 32, 0.1) 90%, transparent 100%);
+    }
+
+    .da-hero-left {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      max-width: 900px;
+    }
+
+    .da-hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      max-width: 900px;
+    }
+
+    .da-hero-right {
+      display: none;
+    }
+
+    .da-logo {
+      width: 55%;
+      max-width: 160px;
+      height: auto;
+      display: block;
+      margin: 0 auto 1.25rem;
+      animation: da-breathe 5s ease-in-out infinite;
+    }
+
+    @keyframes da-breathe {
+
+      0%,
+      100% {
+        opacity: 0.82;
+      }
+
+      50% {
+        opacity: 1;
+      }
+    }
+
+    @media(min-width:1024px) {
+      .da-logo {
+        max-width: 280px;
+        margin: 0 0 1.5rem;
+      }
+    }
+
+    .da-hero-eyebrow {
+      margin-bottom: 1.2rem;
+    }
+
+    .da-hero-title {
+      font-family: 'PP Watch', 'Montserrat', sans-serif !important;
+      font-size: clamp(1.8rem, 7vw, 2.4rem);
+      line-height: 1.05 !important;
+      margin-bottom: 0.25rem;
+    }
+
+    .da-hero-sub {
+      font-size: clamp(1.2rem, 4vw, 2.2rem);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      color: #856F43;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      margin-bottom: 2.5rem;
+    }
+
+    .da-hero-promise {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 400;
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.80);
+      letter-spacing: 0.03em;
+      max-width: 520px;
+      margin: 0 auto 1.25rem;
+      line-height: 1.7;
+    }
+
+    .da-hero-ctas {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.65rem;
+      margin-top: 0;
+    }
+
+    .da-hero-ctas .da-btn {
+      width: auto;
+      justify-content: center;
+    }
+
+    .da-hero-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .da-meta-row {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      justify-content: center;
+    }
+
+    .da-hero-meta span {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.74rem;
+      letter-spacing: 0.05em;
+      color: rgba(255, 255, 255, 0.80);
+      text-transform: uppercase;
+      text-align: left;
+    }
+
+    .da-scroll-hint {
+      display: none;
+    }
+
+    @keyframes da-scroll-pulse {
+
+      0%,
+      100% {
+        opacity: 0.4;
+        transform: scaleY(1)
+      }
+
+      50% {
+        opacity: 1;
+        transform: scaleY(0.6)
+      }
+    }
+
+    /* ── HERO DESKTOP ── */
+    @media(min-width:1024px) {
+      .da-hero-section {
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 0;
+        min-height: 100svh;
+        position: relative;
+      }
+
+      /* imagem preenche a seção inteira — sem corte lateral */
+      .da-hero-right {
+        display: block;
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+      }
+
+      .da-hero-right img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 30%;
+        display: block;
+      }
+
+      .da-hero-right::before {
+        display: none;
+      }
+
+      /* gradiente esquerdo — transição suave navy → imagem */
+      .da-hero-section::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to right,
+            #050B20 0%,
+            #050B20 32%,
+            rgba(5, 11, 32, 0.99) 42%,
+            rgba(5, 11, 32, 0.92) 52%,
+            rgba(5, 11, 32, 0.65) 64%,
+            rgba(5, 11, 32, 0.28) 76%,
+            rgba(5, 11, 32, 0.06) 87%,
+            transparent 95%);
+        z-index: 2;
+        pointer-events: none;
+      }
+
+      /* fade inferior — dissolve em navy para o próximo bloco */
+      .da-hero-section::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 45%;
+        background: linear-gradient(to top,
+            #050B20 0%,
+            rgba(5, 11, 32, 0.85) 25%,
+            rgba(5, 11, 32, 0.4) 55%,
+            transparent 100%);
+        z-index: 2;
+        pointer-events: none;
+      }
+
+      .da-hero-bg {
+        display: none;
+      }
+
+      .da-scroll-hint {
+        display: none;
+      }
+
+      /* conteúdo esquerdo */
+      .da-hero-left {
+        position: relative;
+        z-index: 3;
+        width: 55%;
+        flex-shrink: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: left;
+        max-width: none;
+        padding: 7rem 3rem 7rem max(3rem, 6vw);
+      }
+
+      .da-hero-left .da-hero-promise {
+        margin: 0 0 1.5rem;
+      }
+
+      .da-hero-title {
+        font-size: clamp(2.2rem, 3.8vw, 3.2rem);
+      }
+
+      .da-hero-sub {
+        margin-bottom: 1.25rem;
+      }
+
+      .da-hero-ctas {
+        display: flex;
+        justify-content: flex-start;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+        margin-top: 0.5rem;
+      }
+
+      .da-hero-meta {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .da-meta-row {
+        display: flex;
+        align-items: center;
+        gap: 0.45rem;
+        justify-content: flex-start;
+      }
+
+      .da-hero-meta span {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 0.8rem;
+        letter-spacing: 0.05em;
+        color: rgba(255, 255, 255, 0.80);
+        text-transform: uppercase;
+        text-align: left;
+      }
+
+      .da-hero-ctas .da-btn {
+        width: auto;
+      }
+    }
+
+    /* Manifesto */
+    .da-manifesto {
+      padding: 5rem 1.5rem;
+      text-align: center;
+      border-top: 1px solid rgba(133, 111, 67, 0.15);
+      border-bottom: 1px solid rgba(133, 111, 67, 0.15);
+    }
+
+    .da-manifesto-text {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: clamp(1.4rem, 4vw, 3rem);
+      line-height: 1.35;
+      color: #FAFAFA;
+      max-width: 820px;
+      margin: 0 auto;
+      letter-spacing: 0.01em;
+    }
+
+    .da-manifesto-text em {
+      color: #856F43;
+      font-style: normal;
+    }
+
+    .da-manifesto-dash {
+      color: rgba(133, 111, 67, 0.4);
+      letter-spacing: 0.2em;
+    }
+
+    /* Espaços */
+    .da-spaces {
+      padding: 5rem 1.5rem;
+    }
+
+    .da-spaces-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .da-spaces-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    @media(min-width: 768px) {
+      .da-spaces-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .da-space-card {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 4/5;
+      cursor: default;
+    }
+
+    .da-space-card.da-space-wide {
+      grid-column: span 2;
+      aspect-ratio: 16/9;
+    }
+
+    @media(max-width: 767px) {
+      .da-space-card.da-space-wide {
+        grid-column: span 2;
+      }
+    }
+
+    .da-space-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.7s ease;
+    }
+
+    .da-space-card:hover .da-space-img {
+      transform: scale(1.06);
+    }
+
+    .da-space-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(5, 11, 32, 0.9) 0%, rgba(5, 11, 32, 0.1) 60%);
+      display: flex;
+      align-items: flex-end;
+      padding: 1.5rem;
+      transition: background 0.4s;
+    }
+
+    .da-space-card:hover .da-space-overlay {
+      background: linear-gradient(to top, rgba(5, 11, 32, 0.95) 0%, rgba(5, 11, 32, 0.25) 70%);
+    }
+
+    .da-space-label {}
+
+    .da-space-name {
+      font-family: 'Tusker Grotesk 5600 Semibold', sans-serif;
+      font-size: 1.3rem;
+      color: #FAFAFA;
+      letter-spacing: 0.05em;
+      display: block;
+    }
+
+    .da-space-desc {
+      font-size: 0.7rem;
+      color: rgba(133, 111, 67, 0.8);
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      display: block;
+      margin-top: 0.2rem;
+    }
+
+    /* Galeria */
+    .da-gallery {
+      padding: 2px;
+    }
+
+    .da-gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2px;
+    }
+
+    @media(min-width: 768px) {
+      .da-gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .da-gallery-item {
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      position: relative;
+    }
+
+    .da-gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s ease;
+    }
+
+    .da-gallery-item:hover img {
+      transform: scale(1.05);
+    }
+
+    /* Fachada strip */
+    .da-fachada {
+      height: 60vh;
+      min-height: 320px;
+      background-image: url('assets/img/fachada.webp');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+
+    .da-fachada::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, rgba(5, 11, 32, 0.3) 0%, rgba(5, 11, 32, 0.7) 100%);
+    }
+
+    /* CTA / Location */
+    .da-cta-section {
+      padding: 5rem 1.5rem 4rem;
+      text-align: center;
+      border-top: 1px solid rgba(133, 111, 67, 0.15);
+    }
+
+    .da-cta-title {
+      font-family: 'Tusker Grotesk 5600 Semibold', sans-serif;
+      font-size: clamp(2rem, 6vw, 4.5rem);
+      color: #FAFAFA;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .da-cta-sub {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.5);
+      letter-spacing: 0.04em;
+      margin-bottom: 3rem;
+    }
+
+    .da-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 1rem 2.5rem;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      border: 1px solid rgba(133, 111, 67, 0.6);
+      color: #856F43;
+      background: transparent;
+      cursor: pointer;
+      transition: background 0.3s, color 0.3s, border-color 0.3s;
+      text-decoration: none;
+    }
+
+    .da-btn:hover {
+      background: rgba(133, 111, 67, 0.12);
+      border-color: #856F43;
+      color: #A98F5C;
+    }
+
+    .da-btn-solid {
+      background: #856F43;
+      color: #FFFFFF;
+      border-color: #856F43;
+    }
+
+    .da-btn-solid:hover {
+      background: #A98F5C;
+      border-color: #A98F5C;
+      color: #FFFFFF;
+    }
+
+    .da-cta-btns {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 5rem;
+    }
+
+    .da-divider {
+      width: 48px;
+      height: 1px;
+      background: rgba(133, 111, 67, 0.4);
+      margin: 3rem auto;
+    }
+
+    .da-disclaimer {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.7rem;
+      color: rgba(255, 255, 255, 0.3);
+      letter-spacing: 0.05em;
+      line-height: 1.6;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .da-plus18 {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: rgba(255, 255, 255, 0.4);
+      margin-bottom: 1rem;
+    }
+
+
+    /* ---------- Respiro no topo em celular baixo (sem a barra, o texto encostava no topo em 320x568) ---------- */
+    @media (max-width: 1023px) {
+      .da-hero-section {
+        padding-top: 2.5rem;
+      }
+    }
+
+    /* ---------- Título do topo: linhas equilibradas (evita "BATEL." sozinho na última linha) ---------- */
+    .da-hero-title,
+    .da-hero-title span {
+      text-wrap: balance;
+    }
+
+    .da-hero-title span {
+      display: block;
+    }
+
+    /* ---------- Responsividade (ajustes 23/11) ---------- */
+    /* Computador com tela baixa (ex.: notebook 1366x768): o botão do topo ficava abaixo da dobra */
+    @media (min-width: 1024px) and (max-height: 820px) {
+      .da-hero-left { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+      .da-hero-title { font-size: min(clamp(2.2rem, 3.8vw, 3.2rem), 6.8svh); }
+      .da-logo { max-width: 220px; }
+    }
+    /* Celular estreito: textos dos cards mais compactos */
+    @media (max-width: 400px) {
+      .da-space-overlay { padding: 1rem; }
+      .da-space-name { font-size: 1.15rem; }
+      .da-space-desc { letter-spacing: 0.14em; }
+    }
+    /* Celular muito estreito (< 360px): cards em 1 coluna */
+    @media (max-width: 359px) {
+      .da-spaces-grid { grid-template-columns: 1fr; }
+      .da-space-card, .da-space-card.da-space-wide { grid-column: auto; aspect-ratio: 16/10; }
+    }
+
+    /* Subtítulo do topo: cada frase em um bloco; no celular, linhas equilibradas (sem palavra sozinha) */
+    .da-promise-line { display: block; }
+    @media (max-width: 1023px) { .da-promise-line { text-wrap: balance; } }
+
+    /* ---------- Rodapé (padrão visual do site, sem as rotas da SPA) ---------- */
+    .lp-footer {
+      background: #101A2B;
+      border-top: 1px solid #1f2937;
+      color: #fff;
+    }
+
+    .lp-footer-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 4rem 1rem;
+    }
+
+    @media (min-width: 640px) {
+      .lp-footer-inner {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .lp-footer-inner {
+        padding-left: 2rem;
+        padding-right: 2rem;
+      }
+    }
+
+    .lp-footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+
+    @media (min-width: 768px) {
+      .lp-footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .lp-footer-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .lp-footer h4 {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: #fff;
+    }
+
+    @media (min-width: 640px) {
+      .lp-footer h4 {
+        font-size: 1.125rem;
+      }
+    }
+
+    .lp-footer p {
+      margin: 0;
+      font-size: 0.875rem;
+      line-height: 1.25rem;
+      color: #fff;
+    }
+
+    .lp-footer .lp-footer-brand>*+* {
+      margin-top: 1rem;
+    }
+
+    .lp-footer-logo {
+      height: 44px;
+      width: auto;
+      display: block;
+    }
+
+    .lp-footer ul {
+      list-style: none;
+      margin: 1rem 0 0;
+      padding: 0;
+      font-size: 0.875rem;
+      line-height: 1.25rem;
+    }
+
+    .lp-footer li+li {
+      margin-top: 0.75rem;
+    }
+
+    .lp-footer a {
+      color: #fff;
+      text-decoration: none;
+      transition: color .15s;
+    }
+
+    .lp-footer a:hover {
+      color: #fb923c;
+    }
+
+    .lp-social {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .lp-social a {
+      transition: transform .15s;
+    }
+
+    .lp-social a:hover {
+      transform: scale(1.1);
+    }
+
+    .lp-social img {
+      width: 32px;
+      height: 32px;
+      border-radius: 9999px;
+      display: block;
+    }
+
+    .lp-contact-item {
+      display: flex;
+      align-items: flex-start;
+    }
+
+    .lp-contact-item svg {
+      width: 16px;
+      height: 16px;
+      margin-right: 0.5rem;
+      margin-top: 2px;
+      flex-shrink: 0;
+      color: #fb923c;
+    }
+
+    .lp-contact-phone {
+      font-weight: 700;
+    }
+
+    .lp-contact-sub {
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.5);
+      margin-top: 2px;
+    }
+
+    .lp-seal {
+      margin-top: 1rem;
+    }
+
+    .lp-seal img {
+      height: 48px;
+      width: auto;
+      display: block;
+    }
+
+    .lp-footer-bottom {
+      margin-top: 4rem;
+      border-top: 1px solid #1f2937;
+      padding-top: 2rem;
+      text-align: center;
+    }
+
+    .lp-footer .lp-footer-legal {
+      margin-top: 0.5rem;
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.5);
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-54RJHTR6" height="0" width="0"
+      style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <main>
+    <div class="da-page">
+
+      <!-- ── HERO ── -->
+      <section class="da-hero-section">
+        <div class="da-hero-bg"><img src="assets/img/foto-principal-mobile.webp" alt="" aria-hidden="true"
+            loading="eager"></div>
+
+        <!-- conteúdo esquerdo (mobile: centrado/fundo · desktop: coluna esquerda) -->
+        <div class="da-hero-left da-hero-content">
+          <p class="da-overline da-hero-eyebrow">A sala mais exclusiva do Paraná</p>
+          <img class="da-logo" src="assets/logos/diamond-apostou-loterias-horizontal-branco.svg" width="1875"
+            height="456" alt="Diamond Apostou Loterias" loading="eager">
+          <p class="da-display da-hero-title" style="margin-bottom:1.5rem;letter-spacing:0.04em;">A NOVA ERA DAS
+            LOTERIAS<br><span style="color:#856F43">TEM ENDEREÇO NO BATEL.</span></p>
+          <p class="da-hero-promise">
+            <span class="da-promise-line">Tudo que há de melhor no entretenimento lotérico.</span><span class="da-promise-line">Um lugar para chegar, ficar à vontade e voltar.</span>
+          </p>
+          <div class="da-hero-meta">
+            <div class="da-meta-row">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#856F43" stroke-width="2.5"
+                style="flex-shrink:0;opacity:0.9;">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Av. do Batel, 1473 &nbsp;·&nbsp; Batel, Curitiba</span>
+            </div>
+            <div class="da-meta-row">
+              <span
+                style="width:6px;height:6px;min-width:6px;background:#4ade80;border-radius:50%;animation:status-pulse 2s infinite;"></span>
+              <span>Aberto todos os dias &nbsp;·&nbsp; 15h às 4h</span>
+            </div>
+          </div>
+          <div class="da-hero-ctas">
+            <a href="https://maps.app.goo.gl/6r7na7hdsD2brT2A8" target="_blank" rel="noopener noreferrer"
+              class="da-btn da-btn-solid">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Ver no Maps
+            </a>
+          </div>
+        </div>
+
+        <!-- imagem fachada (desktop only) -->
+        <div class="da-hero-right">
+          <img src="assets/img/foto-principal-desktop.webp" alt="Apostou Diamond" loading="eager">
+        </div>
+
+        <div class="da-scroll-hint">
+          <span>Ver mais</span>
+          <div class="da-scroll-line"></div>
+        </div>
+      </section>
+
+      <!-- ── INTRO ── -->
+      <section class="da-manifesto">
+        <p class="da-manifesto-text">
+          Uma experiência completa de entretenimento.<br>
+          <em>Para aproveitar com calma, do seu jeito.</em>
+        </p>
+      </section>
+
+      <!-- ── ESPAÇOS ── -->
+      <section class="da-spaces">
+        <div class="da-spaces-header">
+          <p class="da-overline" style="margin-bottom:1.25rem">O que você encontra aqui</p>
+          <h2 class="da-display" style="font-size:clamp(2rem,6vw,4rem);color:#FAFAFA">TUDO EM<br><span
+              style="color:#856F43">UM SÓ LUGAR.</span></h2>
+        </div>
+        <div class="da-spaces-grid">
+          <div class="da-space-card da-space-wide">
+            <img class="da-space-img" src="assets/img/salao-principal.webp" alt="Salão principal Diamond"
+              loading="lazy">
+            <div class="da-space-overlay">
+              <div class="da-space-label">
+                <span class="da-space-name">SALÃO PRINCIPAL</span>
+                <span class="da-space-desc">Ambiente confortável e climatizado</span>
+              </div>
+            </div>
+          </div>
+          <div class="da-space-card">
+            <img class="da-space-img" src="assets/img/vlts-1.webp" alt="VLTs Diamond" loading="lazy">
+            <div class="da-space-overlay">
+              <div class="da-space-label">
+                <span class="da-space-name">VIDEOLOTERIA</span>
+                <span class="da-space-desc">Terminais modernos e jogos variados</span>
+              </div>
+            </div>
+          </div>
+          <div class="da-space-card">
+            <img class="da-space-img" src="assets/img/charutaria.webp" alt="Lounge Diamond" loading="lazy">
+            <div class="da-space-overlay">
+              <div class="da-space-label">
+                <span class="da-space-name">LOUNGE</span>
+                <span class="da-space-desc">Seleção premium de charutos</span>
+              </div>
+            </div>
+          </div>
+          <div class="da-space-card">
+            <img class="da-space-img" src="assets/img/foto-bar.webp" alt="Bar Diamond" loading="lazy">
+            <div class="da-space-overlay">
+              <div class="da-space-label">
+                <span class="da-space-name">BAR</span>
+                <span class="da-space-desc">Drinks variados para todos os gostos</span>
+              </div>
+            </div>
+          </div>
+          <div class="da-space-card">
+            <img class="da-space-img" src="assets/img/mesa-de-poker.webp" alt="Mesa de Poker Diamond" loading="lazy">
+            <div class="da-space-overlay">
+              <div class="da-space-label">
+                <span class="da-space-name">MESA DE POKER</span>
+                <span class="da-space-desc">Reserve para jogar com seu grupo</span>
+              </div>
+            </div>
+          </div>
+          <div class="da-space-card" style="grid-column:1/-1;aspect-ratio:21/9;">
+            <img class="da-space-img" src="assets/img/vinhos.webp" alt="Adega Diamond" loading="lazy">
+            <div class="da-space-overlay">
+              <div class="da-space-label">
+                <span class="da-space-name">CARTA DE VINHOS</span>
+                <span class="da-space-desc">Rótulos nacionais e importados</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── ESCADARIA ── -->
+      <section style="position:relative;height:70vh;min-height:420px;overflow:hidden;">
+        <img src="assets/img/dsc05880.webp" alt="Entrada Diamond" loading="lazy"
+          style="width:100%;height:100%;object-fit:cover;object-position:left center;display:block;">
+        <div
+          style="position:absolute;inset:0;background:linear-gradient(to right,rgba(5,11,32,0.97) 0%,rgba(5,11,32,0.85) 45%,rgba(5,11,32,0.3) 100%);display:flex;align-items:center;padding:3rem 2rem;">
+          <div style="max-width:560px;">
+            <p class="da-display" style="font-size:clamp(1.8rem,5vw,3.5rem);color:#FAFAFA;">UMA EXPERIÊNCIA<br><span
+                style="color:#856F43">DIFERENTE</span></p>
+            <p
+              style="font-family:Montserrat,sans-serif;font-weight:400;font-size:0.95rem;color:rgba(255,255,255,0.7);margin-top:1.25rem;line-height:1.7;">
+              Do mármore da entrada às luzes do salão, cada detalhe da Diamond foi pensado para você chegar, ser bem
+              recebido e aproveitar sem pressa.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── GALERIA ── -->
+      <section class="da-gallery">
+        <div class="da-gallery-grid">
+          <div class="da-gallery-item">
+            <img src="assets/img/recepcao.webp" alt="Recepção Diamond" loading="lazy">
+          </div>
+          <div class="da-gallery-item">
+            <img src="assets/img/vlts-2.webp" alt="VLTs Diamond" loading="lazy">
+          </div>
+          <div class="da-gallery-item">
+            <img src="assets/img/dsc05881.webp" alt="Interior Diamond" loading="lazy">
+          </div>
+          <div class="da-gallery-item">
+            <img src="assets/img/vlt-3.webp" alt="VLT Diamond" loading="lazy">
+          </div>
+          <div class="da-gallery-item">
+            <img src="assets/img/vlt-4.webp" alt="VLT Diamond" loading="lazy">
+          </div>
+          <div class="da-gallery-item">
+            <img src="assets/img/dsc05805.webp" alt="Diamond" loading="lazy" style="object-position: center 75%;">
+          </div>
+        </div>
+      </section>
+
+      <!-- ── FACHADA ── -->
+      <section class="da-fachada"></section>
+
+
+      <!-- ── CTA / LOCALIZAÇÃO ── -->
+      <section class="da-cta-section">
+        <img src="assets/logos/diamond-apostou-loterias-vertical-branco.svg" width="1051" height="685"
+          alt="Diamond Apostou Loterias" loading="lazy"
+          style="width:60%;max-width:240px;height:auto;display:block;margin:0 auto 2.5rem;opacity:0.9;">
+        <p class="da-overline" style="margin-bottom:1rem">Onde nos encontrar</p>
+        <h2 class="da-cta-title">VENHA CONHECER</h2>
+        <p class="da-cta-sub">Aberto todos os dias. Veja no mapa como chegar.</p>
+        <div class="da-cta-btns">
+          <a href="https://maps.app.goo.gl/6r7na7hdsD2brT2A8" target="_blank" rel="noopener noreferrer"
+            class="da-btn da-btn-solid">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            Ver no Maps
+          </a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="lp-footer">
+    <div class="lp-footer-inner">
+      <div class="lp-footer-grid">
+        <div class="lp-footer-brand">
+          <img class="lp-footer-logo" src="assets/logos/apostou-loterias-branca.svg" width="1795" height="525" alt="Apostou Loterias" loading="lazy"
+            decoding="async">
+          <p>A maior rede de salas de videoloterias regulamentada do Paraná. Entretenimento legalizado, seguro e com
+            prêmios instantâneos.</p>
+          <div class="lp-social">
+            <a href="https://www.instagram.com/apostou.loterias/" target="_blank" rel="noopener noreferrer"><img
+                src="assets/img/social-instagram.avif" alt="Instagram" loading="lazy" decoding="async"></a>
+            <a href="https://www.facebook.com/apostou.loterias" target="_blank" rel="noopener noreferrer"><img
+                src="assets/img/social-facebook.avif" alt="Facebook" loading="lazy" decoding="async"></a>
+            <a href="https://www.linkedin.com/company/apostou/" target="_blank" rel="noopener noreferrer"><img
+                src="assets/img/social-linkedin.avif" alt="LinkedIn" loading="lazy" decoding="async"></a>
+          </div>
+        </div>
+
+        <div>
+          <h4>LINKS ÚTEIS</h4>
+          <ul>
+            <li><a href="https://suporte.apostouloterias.com.br/hc/pt-br" target="_blank"
+                rel="noopener noreferrer">Suporte</a></li>
+            <li><a href="assets/docs/politica-jogo-responsavel.pdf" target="_blank" rel="noopener noreferrer">Jogo
+                Responsável</a></li>
+            <li><a href="assets/docs/politica-privacidade.pdf" target="_blank" rel="noopener noreferrer">Política de
+                Privacidade</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>CONTATO</h4>
+          <ul>
+            <li class="lp-contact-item">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+              </svg>
+              <a href="tel:08000004136">
+                <div class="lp-contact-phone">0800 000 4136</div>
+                <div class="lp-contact-sub">Seg a sex, das 8h às 17h</div>
+              </a>
+            </li>
+            <li><a class="lp-contact-item" href="mailto:suporte@apostouloterias.com.br"><svg
+                  xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                  stroke="currentColor" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75">
+                  </path>
+                </svg>suporte@apostouloterias.com.br</a></li>
+          </ul>
+          <div class="lp-seal"><img src="assets/img/aviso-jogo-responsavel.webp"
+              alt="Aviso de Jogo Responsável e Legalizado" loading="lazy" decoding="async"></div>
+          <div class="lp-seal">
+            <a href="https://www.lottopar.pr.gov.br/Pagina/Operadores-Autorizados-Prognostico-e-Passivo" target="_blank"
+              rel="noopener noreferrer"><img src="assets/logos/lottopar-autorizado.png" alt="Autorizado Lottopar"
+                loading="lazy" decoding="async"></a>
+          </div>
+        </div>
+      </div>
+      <div class="lp-footer-bottom">
+        <p>© 2026 Apostou Loterias. Todos os direitos reservados.</p>
+        <p class="lp-footer-legal">Apostou Diamond &nbsp;·&nbsp; Operado pela BETPR Concessionária de Loterias do Estado
+          do Paraná.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
