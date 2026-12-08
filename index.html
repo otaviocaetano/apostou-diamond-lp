@@ -8,6 +8,9 @@
            Uber, aviso +18 do "Venha conhecer" e selos ISO removidos; linha da BETPR movida para o rodapé; e-mail suporte@apostouloterias.com.br.
   Logos Diamond Apostou Loterias (SVG do Drive) no topo e no "Venha conhecer".
   Logo Apostou Loterias (SVG de apostouloterias-site/imagens/design_assets) no rodapé.
+  Rodapé: colunas da versão publicada (marca, links úteis, contato), sem os selos +18/Autorizado;
+           no fim da página, rodape-universal-unico.html (07/12/2026), padrão do apostouloterias.com.br.
+  Chat: Zoho SalesIQ antes do </body>.
   Domínio: https://apostoudiamond.com.br/ (og:image, og:url e canonical já apontam para ele).
 -->
 <html lang="pt-BR">
@@ -35,7 +38,7 @@
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/TuskerGrotesk-5600Semibold.woff2" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet">
 
   <script>
@@ -1148,9 +1151,9 @@
     .da-promise-line { display: block; }
     @media (max-width: 1023px) { .da-promise-line { text-wrap: balance; } }
 
-    /* ---------- Rodapé (padrão visual do site, sem as rotas da SPA) ---------- */
+    /* ---------- Rodapé de colunas (marca, links úteis, contato), como na versão publicada ---------- */
     .lp-footer {
-      background: #101A2B;
+      background: #071729; /* mesmo fundo do rodapé padronizado logo abaixo (era #101A2B) */
       border-top: 1px solid #1f2937;
       color: #fff;
     }
@@ -1291,36 +1294,379 @@
       margin-top: 2px;
     }
 
-    .lp-seal {
-      margin-top: 1rem;
+    /* Sem a faixa de baixo: o rodapé padronizado (.ap-footer) vem logo em seguida.
+       Mesma largura e margem lateral do .ap-footer__container (1320px, 28px), e o conteúdo
+       recuado 23px (padding 22px + borda 1px do card) para alinhar com o logo do card. */
+    .lp-footer-inner {
+      max-width: 1320px;
+      padding: 4rem 28px 0;
     }
 
-    .lp-seal img {
-      height: 48px;
-      width: auto;
+    .lp-footer-grid {
+      padding-left: 23px;
+      padding-right: 23px;
+    }
+
+    /* Computador: LINKS ÚTEIS no centro da tela e CONTATO no canto direito (textos seguem alinhados à esquerda) */
+    @media (min-width: 1024px) {
+      .lp-footer-links {
+        justify-self: center;
+      }
+
+      /* CONTATO encostado à direita, espelhando o logo à esquerda (mesma borda interna do card) */
+      .lp-footer-contato {
+        justify-self: end;
+      }
+    }
+
+    /* Tablet e celular: tudo centralizado, como o card padronizado abaixo */
+    @media (max-width: 1023px) {
+      .lp-footer-inner {
+        padding-top: 3rem;
+      }
+
+      .lp-footer-grid {
+        text-align: center;
+        justify-items: center;
+        padding-left: 0;
+        padding-right: 0;
+      }
+
+      .lp-footer-brand {
+        grid-column: 1 / -1;
+      }
+
+      .lp-footer-logo {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .lp-footer .lp-footer-brand p {
+        max-width: 30rem;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .lp-social,
+      .lp-contact-item {
+        justify-content: center;
+      }
+
+      /* Telefone + horário ficam alinhados à esquerda, colados no ícone; o conjunto é que fica no centro */
+      .lp-contact-item > a {
+        text-align: left;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .lp-footer-inner {
+        padding: 2.5rem 16px 0;
+      }
+
+      .lp-footer-grid {
+        gap: 2.25rem;
+      }
+    }
+
+/* ==================== Rodapé (rodape-universal-unico.html, 07/12/2026) ==================== */
+/* Variáveis e reset da página de demonstração, aqui restritos ao rodapé */
+.ap-footer {
+      --footer-bg: #071729;
+      --footer-surface: #0c213a;
+      --footer-border: rgba(255, 255, 255, 0.10);
+      --footer-text: #e8eef5;
+      --footer-muted: #9eb0c7;
+      --footer-accent: #ff5500;
+      --footer-accent-hover: #ff732d;
+      --lottopar-green: #a4ce2e;
+      --lottopar-blue: #00549f;
+      --lottopar-navy: #072b54;
+    
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+:where(.ap-footer), :where(.ap-footer) *, :where(.ap-footer) *::before, :where(.ap-footer) *::after { box-sizing: border-box; margin: 0; padding: 0; }
+/* A LP aplica Montserrat direto em p/span/div/a; aqui o rodapé volta a herdar a própria fonte */
+.ap-footer :is(p, span, div, a) { font-family: inherit; }
+.ap-footer {
+      width: 100%;
+      background-color: var(--footer-bg);
+      color: var(--footer-text);
+    }
+
+    .ap-footer__container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 32px 28px 24px;
+    }
+
+    /* --- Bloco regulatório: selos + texto legal + © + barra verde (última linha) --- */
+    .ap-footer__regulatory-block {
+      margin-top: 20px;
+      background-color: transparent;
+      border: 1px solid var(--footer-border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .ap-footer__reg-seals {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 22px;
+    }
+
+    .ap-footer__reg-logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .ap-footer__reg-logo svg {
       display: block;
+      width: 200px;
+      height: 59px;
     }
 
-    .lp-footer-bottom {
-      margin-top: 4rem;
-      border-top: 1px solid #1f2937;
-      padding-top: 2rem;
+    /* REGRA LOTTOPAR: Selo Site Autorizado com dimensão mínima oficial 256px x 105px */
+    .ap-footer__lottopar-seal {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 256px;
+      min-height: 105px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .ap-footer__lottopar-seal img {
+      display: block;
+      width: 256px;
+      height: 105px;
+      min-width: 256px;
+      min-height: 105px;
+      object-fit: contain;
+    }
+
+    /* Selo (+18) Jogue com Responsabilidade */
+    .ap-footer__age-seal {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 76px;
+      padding: 8px 4px;
+      background-color: transparent;
+      border: none;
+      flex-shrink: 0;
+      text-align: left;
+    }
+
+    .ap-footer__age-seal svg {
+      width: 40px;
+      height: 40px;
+    }
+
+    .ap-footer__age-text {
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.3;
+      text-transform: uppercase;
+      color: #ffffff;
+    }
+
+    /* Selos ISO GCS */
+    .ap-footer__iso-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .ap-footer__iso-badges {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .ap-footer__iso-badge-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      overflow: hidden;
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .ap-footer__iso-badge-link:hover {
+      transform: translateY(-2px) scale(1.04);
+      filter: brightness(1.06);
+    }
+
+    .ap-footer__iso-badge-link img {
+      height: 92px;
+      width: 92px;
+      display: block;
+      object-fit: contain;
+    }
+
+    /* --- Texto legal oficial + © --- */
+    .ap-footer__reg-legal {
+      border-top: 1px solid var(--footer-border);
+      padding: 12px 22px;
+      background-color: transparent;
+    }
+
+    .ap-footer__legal-official {
+      font-size: 14px;
+      line-height: 1.5;
+      color: #c2d0e0;
       text-align: center;
     }
 
-    /* Ofício LOTTOPAR nº 054/2026: a frase em texto, além do aviso em imagem */
-    .lp-footer .lp-footer-aviso {
-      margin-bottom: 0.75rem;
-      font-size: 0.9375rem;
-      font-weight: 700;
+    .ap-footer__copyright {
+      margin-top: 6px;
+      font-size: 14px;
+      color: var(--footer-muted);
+      text-align: center;
     }
 
-    .lp-footer .lp-footer-legal {
-      margin-top: 0.5rem;
-      font-size: 0.75rem;
-      color: rgba(255, 255, 255, 0.5);
+    /* --- Barra verde LOTTOPAR: sempre a última coisa do componente --- */
+    .ap-footer__lottopar-bar {
+      width: 100%;
+      background-color: var(--lottopar-green);
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
-  </style>
+
+    .ap-footer__lottopar-bar-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+    }
+
+    .ap-footer__lottopar-bar svg {
+      width: 290px;
+      height: 36px;
+    }
+
+    /* ==========================================================================
+       TELAS MÉDIAS (768px a 1199px): os 4 itens não cabem numa linha só,
+       então quebram em duas linhas centralizadas
+       ========================================================================== */
+    @media (max-width: 1199px) {
+      .ap-footer__reg-seals {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px 28px;
+      }
+    }
+
+    /* ==========================================================================
+       CELULAR (<= 767px) — modelo 390px
+       ========================================================================== */
+    @media (max-width: 767px) {
+      .ap-footer__container {
+        max-width: none;
+        padding: 24px 16px 20px;
+      }
+
+      .ap-footer__regulatory-block {
+        margin-top: 14px;
+      }
+
+      .ap-footer__reg-seals {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: flex-start;
+        text-align: center;
+        gap: 14px;
+        padding: 16px 14px;
+      }
+
+      .ap-footer__reg-logo svg {
+        width: 214px;
+        height: 63px;
+      }
+
+      .ap-footer__age-seal {
+        gap: 14px;
+        min-height: 0;
+      }
+
+      .ap-footer__age-seal svg {
+        width: 42px;
+        height: 42px;
+      }
+
+      .ap-footer__age-text {
+        font-size: 14px;
+      }
+
+      .ap-footer__iso-wrap {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+        width: 100%;
+      }
+
+      .ap-footer__iso-badges {
+        flex-wrap: wrap;
+        gap: 14px;
+        max-width: 220px;
+      }
+
+      .ap-footer__iso-badge-link img {
+        height: 82px;
+        width: 82px;
+      }
+
+      .ap-footer__reg-legal {
+        padding: 12px 14px;
+      }
+
+      .ap-footer__legal-official {
+        font-size: 13.5px;
+      }
+
+      .ap-footer__lottopar-bar {
+        padding: 10px 14px;
+      }
+
+      .ap-footer__lottopar-bar svg {
+        width: 268px;
+        height: 34px;
+      }
+    }
+
+/* ---------- Chat Zoho SalesIQ: bolha redonda, igual ao site Apostou Loterias (apostou-site/src/app/globals.css) ----------
+   Desde 01/12/2026 o Zoho mostra a Vilma em modo "sticker" (quadrada, colada no canto).
+   Diferença do site: a LP não tem barra inferior no celular, então a bolha fica a 16px do pé. */
+#zsiq_float.zsiq-custom-stickercont {
+  width: 64px !important; height: 64px !important; right: 20px !important; bottom: 20px !important;
+  border-radius: 50% !important; overflow: hidden !important;
+  box-shadow: 0 6px 20px rgba(0, 20, 35, 0.28) !important;
+}
+#zsiq_float.zsiq-custom-stickercont #zsiq_cus_sticker {
+  width: 100% !important; height: 100% !important; object-fit: cover; object-position: 50% 12%;
+}
+@media (max-width: 980px) {
+  #zsiq_float.zsiq-custom-stickercont { right: 16px !important; bottom: calc(16px + env(safe-area-inset-bottom, 0px)) !important; }
+  /* No fim da página, a barra verde da LOTTOPAR cresce por baixo da bolha do chat em vez de ficar coberta */
+  body:has(#zsiq_float) .ap-footer__lottopar-bar { padding-bottom: 82px; }
+}
+</style>
 </head>
 
 <body>
@@ -1528,6 +1874,7 @@
     </div>
   </main>
 
+  <!-- Rodapé de colunas: marca, links úteis e contato (selos +18 e Autorizado removidos em 08/12/2026) -->
   <footer class="lp-footer">
     <div class="lp-footer-inner">
       <div class="lp-footer-grid">
@@ -1546,7 +1893,7 @@
           </div>
         </div>
 
-        <div>
+        <div class="lp-footer-links">
           <h4>LINKS ÚTEIS</h4>
           <ul>
             <li><a href="https://suporte.apostouloterias.com.br/hc/pt-br" target="_blank"
@@ -1562,7 +1909,7 @@
           </ul>
         </div>
 
-        <div>
+        <div class="lp-footer-contato">
           <h4>CONTATO</h4>
           <ul>
             <li class="lp-contact-item">
@@ -1584,23 +1931,106 @@
                   </path>
                 </svg>suporte@apostouloterias.com.br</a></li>
           </ul>
-          <div class="lp-seal"><img src="assets/img/aviso-jogo-responsavel.webp"
-              alt="Aviso de Jogo Responsável e Legalizado" loading="lazy" decoding="async"></div>
-          <div class="lp-seal">
-            <a href="https://www.lottopar.pr.gov.br/Pagina/Operadores-Autorizados-Prognostico-e-Passivo" target="_blank"
-              rel="noopener noreferrer"><img src="assets/logos/selo-autorizado-lottopar.png" alt="Autorizado Lottopar"
-                loading="lazy" decoding="async"></a>
-          </div>
         </div>
-      </div>
-      <div class="lp-footer-bottom">
-        <p class="lp-footer-aviso">(+18) – Jogue com Responsabilidade</p>
-        <p>© 2026 Apostou Loterias. Todos os direitos reservados.</p>
-        <p class="lp-footer-legal">Apostou Diamond &nbsp;·&nbsp; Operado pela LPR – Concessionária de Serviços do Estado
-          do Paraná SPE Ltda.</p>
       </div>
     </div>
   </footer>
+
+  <!-- Rodapé: Claude outputs/rodape-universal-unico.html (07/12/2026) -->
+  <footer class="ap-footer" aria-label="Rodapé institucional e regulatório">
+    <div class="ap-footer__container">
+
+      <div class="ap-footer__regulatory-block">
+        <div class="ap-footer__reg-seals">
+          
+          <a href="https://novo.apostouloterias.com.br/" class="ap-footer__reg-logo" aria-label="Apostou Loterias — Site institucional">
+            <svg width="200" height="59" viewBox="0 0 1812.62 530.18" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+              <path fill="#FFFFFF" d="M771.16,507.27h72v20.32h-73.73c-14.7,0-20.33-7.57-20.33-19.89v-124.98h22.05v124.54Z"/>
+              <path fill="#FFFFFF" d="M864.8,454.94c0-41.95,32.65-74.59,74.6-74.59s74.16,32.65,74.16,74.59-32.43,75.24-74.16,75.24-74.6-32.65-74.6-75.24M990.86,454.94c0-30.05-22.7-53.62-51.46-53.62s-51.89,23.57-51.89,53.62,22.92,54.27,51.89,54.27,51.46-23.78,51.46-54.27"/>
+              <polygon fill="#FFFFFF" points="1147.21 403.05 1102.66 403.05 1102.66 527.59 1080.61 527.59 1080.61 403.05 1036.28 403.05 1036.28 382.72 1147.21 382.72 1147.21 403.05"/>
+              <path fill="#FFFFFF" d="M1201.06,527.59c-14.92,0-20.33-7.57-20.33-19.89v-105.09c0-12.32,5.41-19.89,20.33-19.89h79.57v20.11h-77.84v42.16h73.52v20.11h-73.52v42.38h79.35v20.11h-81.08Z"/>
+              <path fill="#FFFFFF" d="M1326.7,527.59v-144.87h50.38c30.7,0,54.7,14.05,54.7,43.89,0,20.54-12.54,35.46-32.87,39.79,11.68,5.62,17.95,17.51,26.38,34.6l13.19,26.59h-23.78l-12.11-24.43c-8.65-17.08-15.78-28.33-36.11-28.33h-17.95l-.22,52.76h-21.62ZM1348.75,403.05l-.22,52.11h28.33c18.59,0,32.22-9.08,32.22-26.59s-14.27-25.52-31.79-25.52h-28.54Z"/>
+              <rect fill="#FFFFFF" x="1481.97" y="382.72" width="22.05" height="144.87"/>
+              <path fill="#FFFFFF" d="M1581.66,400.24c4.32-13.62,14.92-20.11,27.03-20.11s22.92,6.49,27.24,20.11l39.57,127.35h-22.49l-10.59-35.46-67.46.22-10.59,35.25h-22.27l39.57-127.35ZM1581.01,472.24h55.57l-19.46-65.51c-1.51-4.54-4.11-6.7-8.22-6.7-4.32,0-6.92,2.16-8.22,6.7l-19.68,65.51Z"/>
+              <path fill="#FFFFFF" d="M1705.57,499.05l18.59-9.08c5.62,12.54,17.95,19.24,35.03,19.24s29.84-8,29.84-22.27c0-16.01-14.7-18.81-31.78-22.06-21.84-4.33-48.87-11.46-48.87-42.16,0-24,21.84-42.16,49.3-42.16,22.06,0,41.73,10.37,50.38,30.27l-18.38,9.51c-5.84-11.89-16.86-19.24-32.87-19.24-14.7,0-26.6,8.65-26.6,20.97,0,15.56,15.35,19.02,32.87,22.48,21.62,4.33,48,11.46,48,42.16,0,25.51-22.7,43.24-51.89,43.24-24.43,0-44.97-11.02-53.62-30.92"/>
+              <path fill="#FF4E00" d="M1812.62,251.17c0,24.06-19.62,43.68-43.68,43.68s-43.68-19.62-43.68-43.68,19.62-43.68,43.68-43.68,43.68,19.62,43.68,43.68"/>
+              <path fill="#FF4E00" d="M170.75,169.64c0,24.06-19.62,43.68-43.68,43.68s-43.68-19.62-43.68-43.68,19.62-43.68,43.68-43.68,43.68,19.62,43.68,43.68"/>
+              <path fill="#FFFFFF" d="M410.15,44.44c-72.44,0-127.07,53.62-127.07,124.74v196.77l56.65-24.9v-73.11c19.83,17.23,45.55,26.92,72.29,26.92,72.28,0,124.74-52.85,124.74-125.67s-55.61-124.74-126.61-124.74M410.15,98.75c39.23,0,69.96,31.14,69.96,70.89s-31.38,71.36-69.96,71.36-70.42-32.01-70.42-71.36,30.93-70.89,70.42-70.89"/>
+              <path fill="#FFFFFF" d="M1647.58,50.04v115.4c0,51.23-30.45,74.16-60.62,74.16s-59.68-22.79-59.68-73.69V50.04h-56.65v120.54c0,74.33,46.75,124.27,116.34,124.27s117.27-49.75,117.27-123.8V50.04h-56.65Z"/>
+              <path fill="#FFFFFF" d="M688.44,44.44c-34.43,0-66.59,12.99-90.56,36.57-23.85,23.47-36.98,54.78-36.98,88.17,0,70.47,56.02,125.67,127.54,125.67s126.6-55.2,126.6-125.67-55.61-124.74-126.6-124.74M688.44,240.53c-39.09,0-70.89-31.8-70.89-70.89s31.14-71.36,70.89-71.36,69.95,31.34,69.95,71.36-31.38,70.89-69.95,70.89"/>
+              <path fill="#FFFFFF" d="M1167.5,242.25c-2.75.37-5.48.62-8.1.62-25.1,0-40.07-15.85-40.07-42.41v-88.65c0-6.18,5.01-11.19,11.19-11.19h44.35l24.48-50.58h-80.02V0l-56.65,24.9v176.96c0,57.65,35.45,93.46,92.52,93.46,4.08,0,8.21-.31,12.31-.84v-52.23Z"/>
+              <path fill="#FFFFFF" d="M1319.89,44.44c-34.43,0-66.59,12.99-90.56,36.57-23.85,23.47-36.98,54.78-36.98,88.17,0,70.47,56.02,125.67,127.54,125.67s126.6-55.2,126.6-125.67-55.61-124.74-126.6-124.74M1319.89,240.53c-39.09,0-70.89-31.8-70.89-70.89s31.14-71.36,70.89-71.36,69.95,31.34,69.95,71.36-31.38,70.89-69.95,70.89"/>
+              <path fill="#FFFFFF" d="M1020.82,179.01c-6.98-9.18-15.94-16.33-26.64-21.27-5.44-2.5-11.17-4.71-17.1-6.64-5.37-1.75-10.91-3.27-16.61-4.52-11.73-2.56-22.76-5.16-32.79-7.71-9.73-2.47-17.82-5.73-24.05-9.69-5.46-3.46-8.11-8.24-8.11-14.63,0-5.54,1.59-10.1,4.87-13.93,3.44-4,8.05-7.14,13.69-9.31,5.81-2.24,12.27-3.37,19.18-3.37,10.35,0,19.89,2,28.37,5.93,7.38,3.43,13.92,10.16,18.52,18.23l46.14-20.19-1.56-2.52c-5.36-9.37-12.39-17.93-20.89-25.43-8.55-7.54-18.9-13.57-30.77-17.92-11.84-4.33-25.56-6.53-40.79-6.53-17.6,0-33.55,3.3-47.39,9.81-13.95,6.55-25.05,15.62-32.99,26.94-8.02,11.43-12.08,24.64-12.08,39.26,0,15.65,3.61,28.32,10.71,37.69,6.95,9.16,15.9,16.4,26.6,21.49,10.4,4.95,21.78,8.72,33.8,11.19,11.78,2.42,22.82,4.86,32.8,7.23,9.68,2.3,17.75,5.48,23.99,9.42,5.47,3.47,8.12,8.57,8.12,15.6,0,5.86-1.75,10.74-5.34,14.88-3.72,4.29-8.86,7.58-15.26,9.76-6.66,2.27-14.54,3.42-23.43,3.42-12.56,0-23.45-2.3-32.37-6.84-3.79-1.93-7.3-4.54-10.54-7.75-3.73-3.69-7.61-10.08-10.57-15.42l-45.63,19.96-.45.25,1.7,3.35c9.36,18.4,22.87,32.32,40.14,41.37,17.1,8.97,37.17,13.51,59.65,13.51,7.28,0,14.37-.6,21.26-1.71,7.63-1.23,15.01-3.1,22.08-5.66,1.63-.6,3.26-1.21,4.87-1.87,14.93-6.2,27.03-15.25,35.96-26.88,9.05-11.78,13.63-25.68,13.63-41.33s-3.6-28.8-10.71-38.17"/>
+              <path fill="#FFFFFF" d="M127.07,44.44C55.82,44.44,0,99.23,0,169.18s52.74,125.67,120.07,125.67c32.1,0,60.37-12.59,79.76-35.05v29.18h54.31v-119.81c0-71.11-54.63-124.74-127.07-124.74M127.07,241.07c-39.38,0-71.42-32.04-71.42-71.43s32.04-71.43,71.42-71.43,71.43,32.04,71.43,71.43-32.04,71.43-71.43,71.43"/>
+            </svg>
+          </a>
+
+          
+          <a href="https://www.loteriasdoparana.pr.gov.br" class="ap-footer__lottopar-seal" target="_blank" rel="noopener noreferrer" aria-label="Site Autorizado LOTTOPAR — Loterias do Estado do Paraná">
+            <img src="assets/rodape/selo-site-autorizado-lottopar.webp" alt="Selo Site Autorizado LOTTOPAR" loading="lazy" decoding="async" width="256" height="105">
+          </a>
+
+          
+          <div class="ap-footer__age-seal" role="note" aria-label="Proibido para menores de 18 anos. Jogue com responsabilidade.">
+            <svg width="40" height="40" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="21" cy="23" r="16" stroke="#FFFFFF" stroke-width="3.2" stroke-dasharray="78 24" stroke-linecap="round"></circle>
+              <text x="11" y="28.5" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="14.5" font-weight="800">18</text>
+              <path d="M34 7V15M30 11H38" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"></path>
+            </svg>
+            <span class="ap-footer__age-text">Jogue com<br>Responsabilidade</span>
+          </div>
+
+          
+          <div class="ap-footer__iso-wrap">
+            <div class="ap-footer__iso-badges">
+              <a href="https://novo.apostouloterias.com.br/certificados/iso-9001.pdf" class="ap-footer__iso-badge-link" target="_blank" rel="noopener noreferrer" aria-label="Certificado ISO 9001 — Sistema de Gestão da Qualidade (PDF)">
+                <img src="assets/rodape/selo-iso-9001.webp" alt="Certificação GCS ISO 9001" loading="lazy" decoding="async" width="78" height="78">
+              </a>
+              <a href="https://novo.apostouloterias.com.br/certificados/iso-37001.pdf" class="ap-footer__iso-badge-link" target="_blank" rel="noopener noreferrer" aria-label="Certificado ISO 37001 — Sistema de Gestão Antissuborno (PDF)">
+                <img src="assets/rodape/selo-iso-37001.webp" alt="Certificação GCS ISO 37001" loading="lazy" decoding="async" width="78" height="78">
+              </a>
+              <a href="https://novo.apostouloterias.com.br/certificados/iso-37301.pdf" class="ap-footer__iso-badge-link" target="_blank" rel="noopener noreferrer" aria-label="Certificado ISO 37301 — Sistema de Gestão de Compliance (PDF)">
+                <img src="assets/rodape/selo-iso-37301.webp" alt="Certificação GCS ISO 37301" loading="lazy" decoding="async" width="78" height="78">
+              </a>
+              <a href="https://novo.apostouloterias.com.br/certificados/iso-27001.pdf" class="ap-footer__iso-badge-link" target="_blank" rel="noopener noreferrer" aria-label="Certificado ISO 27001 — Segurança da Informação (PDF)">
+                <img src="assets/rodape/selo-iso-27001.webp" alt="Certificação GCS ISO 27001" loading="lazy" decoding="async" width="78" height="78">
+              </a>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="ap-footer__reg-legal">
+          <p class="ap-footer__legal-official">
+            LPR - CONCESSIONÁRIA DE SERVIÇOS DO ESTADO DO PARANÁ SPE LTDA. · CNPJ 51.585.019/0001-88 · Operação autorizada e fiscalizada pela LOTTOPAR · Contrato de concessão 005/2024 e 010/2024 · Jogue com responsabilidade · Venda proibida para menores de 18 anos. Atendimento: 0800 000 4136 e canais digitais 24h.
+          </p>
+          <p class="ap-footer__copyright">© 2026 Apostou Loterias · Curitiba, PR</p>
+        </div>
+
+        
+        <div class="ap-footer__lottopar-bar">
+          <a href="https://www.loteriasdoparana.pr.gov.br" class="ap-footer__lottopar-bar-link" target="_blank" rel="noopener noreferrer" aria-label="LOTTOPAR — Loterias do Estado do Paraná">
+            <svg width="290" height="36" viewBox="0 0 290 36" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LOTTOPAR Loterias do Estado do Paraná">
+              <text x="0" y="27" fill="#00549F" font-family="Plus Jakarta Sans, sans-serif" font-size="24" font-weight="900" letter-spacing="0.5">L</text>
+              <g transform="translate(17, 6)">
+                <circle cx="7" cy="7" r="6.2" fill="#59B82E"></circle>
+                <circle cx="15" cy="7" r="6.2" fill="#59B82E"></circle>
+                <circle cx="7" cy="15" r="6.2" fill="#59B82E"></circle>
+                <circle cx="15" cy="15" r="6.2" fill="#59B82E"></circle>
+              </g>
+              <text x="41" y="27" fill="#00549F" font-family="Plus Jakarta Sans, sans-serif" font-size="24" font-weight="900" letter-spacing="0.4">TTOPAR</text>
+              <text x="150" y="16" fill="#072B54" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.4">LOTERIAS DO</text>
+              <text x="150" y="28" fill="#072B54" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.4">ESTADO DO PARANÁ</text>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Zoho SalesIQ: chat de atendimento ao cliente -->
+  <script>window.$zoho=window.$zoho || {};$zoho.salesiq=$zoho.salesiq||{ready:function(){}}</script><script id="zsiqscript" src="https://salesiq.zohopublic.com/widget?wc=siq48a521d3769b36e97d8618bbc0c87bdfa8c54d3c8ffdc063c2f9cb4ef0358d505b6fa6db8c4ecd62fe157c08594a042b261ad144dd7a5699a6d5eab5f0d5cba1" defer></script>
 </body>
 
 </html>
